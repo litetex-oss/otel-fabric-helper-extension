@@ -14,8 +14,13 @@
     },
     {
       "description": "Ignore project internal dependencies",
-      "packagePattern": "^net.litetex:template-placeholder",
-      "datasources": [
+      "matchPackagePatterns": [
+        "^net.litetex.*:template-placeholder",
+        "^net.litetex.*:demos",
+        "^net.litetex.*:src",
+        "^net.litetex.*:root"
+      ],
+      "matchDatasources": [
         "maven"
       ],
       "enabled": false
@@ -25,7 +30,7 @@
       "matchPackagePatterns": [
         "^net.sourceforge.pmd"
       ],
-      "datasources": [
+      "matchDatasources": [
         "maven"
       ],
       "groupName": "net.sourceforge.pmd"
