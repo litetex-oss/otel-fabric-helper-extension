@@ -15,7 +15,7 @@
     {
       "description": "Ignore project internal dependencies",
       "matchPackagePatterns": [
-        "^net.litetex.*:template-placeholder",
+        "^net.litetex.*:otel-fabric-helper-extension",
         "^net.litetex.*:demos",
         "^net.litetex.*:src",
         "^net.litetex.*:root"
@@ -34,6 +34,17 @@
         "maven"
       ],
       "groupName": "net.sourceforge.pmd"
+    },
+    {
+      "description": "Allow unstable versions for opentelemetry-instrumentation-bom-alpha",
+      "matchPackagePatterns": [
+        "^io.opentelemetry.instrumentation:opentelemetry-instrumentation-bom-alpha"
+      ],
+      "datasources": [
+        "maven"
+      ],
+      "ignoreUnstable": false,
+      "respectLatest": false
     }
   ]
 }
