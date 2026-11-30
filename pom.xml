@@ -33,6 +33,11 @@
 
 	<inceptionYear>2026</inceptionYear>
 
+	<organization>
+		<name>litetex &amp; Contributors</name>
+		<url>https://github.com/litetex-oss</url>
+	</organization>
+
 	<developers>
 		<developer>
 			<name>litetex</name>
