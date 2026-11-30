@@ -7,9 +7,9 @@
 
 	<groupId>net.litetex</groupId>
 	<artifactId>root</artifactId>
-	<version>1.0.0-SNAPSHOT</version>
+	<version>1.0.8-SNAPSHOT</version>
 	<packaging>pom</packaging>
-	<url>https://github.com/litetex-oss/template-placeholder</url>
+	<url>https://github.com/litetex-oss/otel-fabric-helper-extension</url>
 
 	<modules>
 		<module>src</module>
@@ -27,8 +27,8 @@
 		child.scm.connection.inherit.append.path="false"
 		child.scm.developerConnection.inherit.append.path="false"
 		child.scm.url.inherit.append.path="false">
-		<url>https://github.com/litetex-oss/template-placeholder</url>
-		<connection>scm:git:https://github.com/litetex-oss/template-placeholder.git</connection>
+		<url>https://github.com/litetex-oss/otel-fabric-helper-extension</url>
+		<connection>scm:git:https://github.com/litetex-oss/otel-fabric-helper-extension.git</connection>
 	</scm>
 
 	<inceptionYear>2026</inceptionYear>
@@ -42,8 +42,8 @@
 
 	<licenses>
 		<license>
-			<name>Apache-2.0</name>
-			<url>https://www.apache.org/licenses/LICENSE-2.0.txt</url>
+			<name>LGPL-3.0-or-later</name>
+			<url>https://www.gnu.org/licenses/lgpl+gpl-3.0.txt</url>
 			<distribution>repo</distribution>
 		</license>
 	</licenses>
