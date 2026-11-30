@@ -1,3 +1,7 @@
+# 1.0.8
+* Updated dependencies
+* Restructured repo
+
 # 1.0.7
 * Updated dependencies
 
