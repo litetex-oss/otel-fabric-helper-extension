@@ -162,9 +162,9 @@ jobs:
       with:
         upload_url: ${{ needs.prepare-release.outputs.upload_url }}
         asset_path: |
-          ${{ env.PRIMARY_MAVEN_MODULE }}/target/*.jar
-          !${{ env.PRIMARY_MAVEN_MODULE }}/target/*-sources.jar
-          !${{ env.PRIMARY_MAVEN_MODULE }}/target/*-javadoc.jar
+          src/*/target/*.jar
+          !src/*/target/*-sources.jar
+          !src/*/target/*-javadoc.jar
 
   build-pages:
     runs-on: ubuntu-latest
