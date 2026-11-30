@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ExternalDependencies">
     <plugin id="CheckStyle-IDEA" />
-    <plugin id="software.xdev.saveactions" />
-    <plugin id="software.xdev.pmd" />
+    <plugin id="net.litetex.saveactions" />
+    <plugin id="net.litetex.pmd" />
   </component>
 </project>

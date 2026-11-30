@@ -28,6 +28,6 @@ java -javaagent:opentelemetry-javaagent.jar \
 See the [contributing guide](./CONTRIBUTING.md) for detailed instructions on how to get started with our project.
 
 ## Dependencies and Licenses
-View the [license of the current project](LICENSE) or the [summary including all dependencies](https://litetex-oss.github.io/otel-fabric-helper-extension/dependencies)
+View the [license of the current project](LICENSE) or the [summary including all dependencies](https://litetex-oss.github.io/otel-fabric-helper-extension)
 
 The project is based on [this example](https://github.com/open-telemetry/opentelemetry-java-instrumentation/tree/main/examples/extension).
