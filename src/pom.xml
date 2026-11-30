@@ -4,85 +4,18 @@
 	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
 	<modelVersion>4.0.0</modelVersion>
 
-<<<<<<<< HEAD:otel-fabric-helper-extension/pom.xml
-	<groupId>net.litetex</groupId>
-	<artifactId>otel-fabric-helper-extension</artifactId>
-	<version>1.0.8-SNAPSHOT</version>
-	<packaging>jar</packaging>
-
-	<name>otel-fabric-helper-extension</name>
-	<description>otel-fabric-helper-extension</description>
-	<url>https://github.com/litetex-oss/otel-fabric-helper-extension</url>
-
-	<scm>
-		<url>https://github.com/litetex-oss/otel-fabric-helper-extension</url>
-		<connection>scm:git:https://github.com/litetex-oss/otel-fabric-helper-extension.git</connection>
-	</scm>
-
-	<inceptionYear>2025</inceptionYear>
-
-	<developers>
-		<developer>
-			<name>litetex</name>
-			<url>https://github.com/litetex</url>
-		</developer>
-	</developers>
-
-	<licenses>
-		<license>
-			<name>LGPL-3.0-or-later</name>
-			<url>https://www.gnu.org/licenses/lgpl+gpl-3.0.txt</url>
-			<distribution>repo</distribution>
-		</license>
-	</licenses>
-
-	<properties>
-		<javaVersion>21</javaVersion>
-		<maven.compiler.release>${javaVersion}</maven.compiler.release>
-
-		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-		<project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
-
-		<com.google.auto.service.version>1.1.1</com.google.auto.service.version>
-	</properties>
-========
 	<parent>
 		<groupId>net.litetex</groupId>
 		<artifactId>root</artifactId>
-		<version>1.0.0-SNAPSHOT</version>
+		<version>1.0.8-SNAPSHOT</version>
 	</parent>
 
 	<artifactId>src</artifactId>
 	<packaging>pom</packaging>
 
 	<modules>
-		<module>template-placeholder</module>
+		<module>otel-fabric-helper-extension</module>
 	</modules>
->>>>>>>> origin/update-from-template-github_com_litetex-oss_standard-maven-template_master:src/pom.xml
-
-	<dependencyManagement>
-		<dependencies>
-			<dependency>
-				<groupId>io.opentelemetry.instrumentation</groupId>
-				<artifactId>opentelemetry-instrumentation-bom-alpha</artifactId>
-				<version>2.32.0-alpha</version>
-				<type>pom</type>
-				<scope>import</scope>
-			</dependency>
-		</dependencies>
-	</dependencyManagement>
-
-	<dependencies>
-		<dependency>
-			<groupId>io.opentelemetry.javaagent</groupId>
-			<artifactId>opentelemetry-javaagent-extension-api</artifactId>
-		</dependency>
-		<dependency>
-			<groupId>com.google.auto.service</groupId>
-			<artifactId>auto-service-annotations</artifactId>
-			<version>${com.google.auto.service.version}</version>
-		</dependency>
-	</dependencies>
 
 	<build>
 		<pluginManagement>
@@ -169,24 +102,6 @@
 
 			<plugin>
 				<groupId>org.apache.maven.plugins</groupId>
-<<<<<<<< HEAD:otel-fabric-helper-extension/pom.xml
-				<artifactId>maven-compiler-plugin</artifactId>
-				<version>3.16.0</version>
-				<configuration>
-					<release>${maven.compiler.release}</release>
-					<annotationProcessorPaths>
-						<path>
-							<groupId>com.google.auto.service</groupId>
-							<artifactId>auto-service</artifactId>
-							<version>${com.google.auto.service.version}</version>
-						</path>
-					</annotationProcessorPaths>
-				</configuration>
-			</plugin>
-			<plugin>
-				<groupId>org.apache.maven.plugins</groupId>
-========
->>>>>>>> origin/update-from-template-github_com_litetex-oss_standard-maven-template_master:src/pom.xml
 				<artifactId>maven-javadoc-plugin</artifactId>
 				<executions>
 					<execution>
