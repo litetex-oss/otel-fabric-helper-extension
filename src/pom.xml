@@ -81,7 +81,7 @@
 					</properties>
 					<licenseSets>
 						<licenseSet>
-							<header>com/mycila/maven/plugin/license/templates/APACHE-2.txt</header>
+							<header>com/mycila/maven/plugin/license/templates/LGPL-3.txt</header>
 							<includes>
 								<include>src/main/java/**</include>
 								<include>src/test/java/**</include>
