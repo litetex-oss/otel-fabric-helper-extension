@@ -1,6 +1,6 @@
 /*
  * otel-fabric-helper-extension - otel-fabric-helper-extension
- * Copyright © 2026 litetex-oss & Contributorss (${email})
+ * Copyright © 2026 litetex & Contributors (https://github.com/litetex-oss)
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Lesser General Public License as published by
