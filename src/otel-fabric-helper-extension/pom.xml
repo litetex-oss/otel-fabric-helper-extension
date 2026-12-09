@@ -7,7 +7,7 @@
 	<parent>
 		<groupId>net.litetex</groupId>
 		<artifactId>src</artifactId>
-		<version>1.0.9-SNAPSHOT</version>
+		<version>1.0.9</version>
 	</parent>
 	
 	<artifactId>otel-fabric-helper-extension</artifactId>
