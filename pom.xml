@@ -1,22 +1,49 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0"
 	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd"
+	child.project.url.inherit.append.path="false">
 	<modelVersion>4.0.0</modelVersion>
 
 	<groupId>net.litetex</groupId>
-	<artifactId>otel-fabric-helper-extension-root</artifactId>
+	<artifactId>root</artifactId>
 	<version>1.0.8-SNAPSHOT</version>
 	<packaging>pom</packaging>
+	<url>https://github.com/litetex-oss/otel-fabric-helper-extension</url>
 
 	<modules>
-		<module>otel-fabric-helper-extension</module>
+		<module>src</module>
 	</modules>
 
 	<properties>
+		<javaVersion>21</javaVersion>
+		<maven.compiler.release>${javaVersion}</maven.compiler.release>
+
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
 	</properties>
+
+	<scm
+		child.scm.connection.inherit.append.path="false"
+		child.scm.developerConnection.inherit.append.path="false"
+		child.scm.url.inherit.append.path="false">
+		<url>https://github.com/litetex-oss/otel-fabric-helper-extension</url>
+		<connection>scm:git:https://github.com/litetex-oss/otel-fabric-helper-extension.git</connection>
+	</scm>
+
+	<inceptionYear>2026</inceptionYear>
+
+	<organization>
+		<name>litetex &amp; Contributors</name>
+		<url>https://github.com/litetex-oss</url>
+	</organization>
+
+	<developers>
+		<developer>
+			<name>litetex</name>
+			<url>https://github.com/litetex</url>
+		</developer>
+	</developers>
 
 	<licenses>
 		<license>
@@ -25,6 +52,24 @@
 			<distribution>repo</distribution>
 		</license>
 	</licenses>
+
+	<build>
+		<pluginManagement>
+			<plugins>
+				<plugin>
+					<groupId>org.apache.maven.plugins</groupId>
+					<artifactId>maven-compiler-plugin</artifactId>
+					<version>3.16.0</version>
+					<configuration>
+						<release>${maven.compiler.release}</release>
+						<compilerArgs>
+							<arg>-proc:none</arg>
+						</compilerArgs>
+					</configuration>
+				</plugin>
+			</plugins>
+		</pluginManagement>
+	</build>
 
 	<profiles>
 		<profile>
@@ -39,7 +84,7 @@
 							<dependency>
 								<groupId>com.puppycrawl.tools</groupId>
 								<artifactId>checkstyle</artifactId>
-								<version>14.1.0</version>
+								<version>14.5.0</version>
 							</dependency>
 						</dependencies>
 						<configuration>
@@ -77,12 +122,12 @@
 							<dependency>
 								<groupId>net.sourceforge.pmd</groupId>
 								<artifactId>pmd-core</artifactId>
-								<version>7.27.0</version>
+								<version>7.30.0</version>
 							</dependency>
 							<dependency>
 								<groupId>net.sourceforge.pmd</groupId>
 								<artifactId>pmd-java</artifactId>
-								<version>7.27.0</version>
+								<version>7.30.0</version>
 							</dependency>
 						</dependencies>
 					</plugin>
