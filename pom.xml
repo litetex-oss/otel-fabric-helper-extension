@@ -7,7 +7,7 @@
 
 	<groupId>net.litetex</groupId>
 	<artifactId>root</artifactId>
-	<version>1.0.9-SNAPSHOT</version>
+	<version>1.0.10-SNAPSHOT</version>
 	<packaging>pom</packaging>
 	<url>https://github.com/litetex-oss/otel-fabric-helper-extension</url>
 
