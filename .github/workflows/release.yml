@@ -102,19 +102,23 @@ jobs:
           See [Changelog#v${{ steps.version.outputs.release }}](https://github.com/${{ github.repository }}/blob/dev/CHANGELOG.md#${{ steps.version.outputs.releasenumber }}) for more information.
 
           ## Installation
-          Add the following lines to your pom:
-          ```XML
-          <dependency>
-             <groupId>net.litetex</groupId>
-             <artifactId>${{ env.PRIMARY_MAVEN_MODULE }}</artifactId>
-             <version>${{ steps.version.outputs.release }}</version>
-          </dependency>
+          Download the JAR from
+          * [Maven Central](https://repo.maven.apache.org/maven2/net/litetex/${{ env.PRIMARY_MAVEN_MODULE }})
+          * or from the assets below
+
+          And use it like this:
+          ```
+          java -javaagent:opentelemetry-javaagent.jar \
+            -Dotel.javaagent.extensions=${{ env.PRIMARY_MAVEN_MODULE }}-${{ steps.version.outputs.release }}.jar
+            -jar myapp.jar
           ```
 
   publish-maven:
     runs-on: ubuntu-latest
     needs: [prepare-release]
     timeout-minutes: 60
+    permissions:
+      contents: write # Required for uploading release asset
     steps:
     - uses: actions/checkout@v7
 
@@ -133,6 +137,15 @@ jobs:
         PACKAGES_CENTRAL_TOKEN: ${{ secrets.PACKAGES_CENTRAL_TOKEN }}
         SONATYPE_MAVEN_CENTRAL_PORTAL_USERNAME: ${{ secrets.SONATYPE_MAVEN_CENTRAL_PORTAL_USERNAME }}
         SONATYPE_MAVEN_CENTRAL_PORTAL_TOKEN: ${{ secrets.SONATYPE_MAVEN_CENTRAL_PORTAL_TOKEN }}
+
+    - name: Upload release assets
+      uses: shogo82148/actions-upload-release-asset@73f83b114970a3485e1423ecc1fb93d887c9b096 # v1
+      with:
+        upload_url: ${{ needs.prepare-release.outputs.upload_url }}
+        asset_path: |
+          src/*/target/*.jar
+          !src/*/target/*-sources.jar
+          !src/*/target/*-javadoc.jar
 
   build-pages:
     runs-on: ubuntu-latest
