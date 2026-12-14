@@ -27,6 +27,10 @@ If the `dev` is ready for release, create a pull request to the `master`-Branch 
 When the release is finished do the following:
 * Merge the auto-generated PR (with the incremented version number) back into the `dev`
 
+### Publishing locally
+
+Can be done using `mvn install -T2C -DskipTests -P publish -Dgpg.skip`
+
 ### Release failures
 
 There are 2 modes of release failure:
