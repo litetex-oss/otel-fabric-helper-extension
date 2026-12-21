@@ -21,14 +21,11 @@ import static java.util.Collections.singletonList;
 
 import java.util.List;
 
-import com.google.auto.service.AutoService;
-
 import io.opentelemetry.javaagent.extension.instrumentation.InstrumentationModule;
 import io.opentelemetry.javaagent.extension.instrumentation.TypeInstrumentation;
 import io.opentelemetry.sdk.autoconfigure.spi.ConfigProperties;
 
 
-@AutoService(InstrumentationModule.class)
 public class KnotClassLoaderInstrumentationModule extends InstrumentationModule
 {
 	public KnotClassLoaderInstrumentationModule()
