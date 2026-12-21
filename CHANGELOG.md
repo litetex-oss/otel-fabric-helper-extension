@@ -1,3 +1,6 @@
+# 1.0.10
+* Fix service loading not working in 1.0.9
+
 # 1.0.9
 * Updated dependencies
 * Restructured repo
